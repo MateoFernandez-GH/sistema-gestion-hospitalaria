@@ -1,0 +1,16 @@
+
+# Archivos generados por Maven
+target/
+
+# Archivos compilados de Java
+*.class
+
+# Configuraciones locales de IDE
+.idea/
+*.iml
+nbproject/private/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
